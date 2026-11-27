@@ -1,15 +1,12 @@
 # Hi there :eyes:
 
-TypeScript enthusiast, Software engineer @ [Ramify](https://github.com/Ramify)  
-Former Vice-President @ [PoC Innovation](https://github.com/PoCInnovation)  
+Fullstack Engineer specialized in the TypeScript ecosystem (NestJS, React, Expo, Next)  
 
-Projects I currently love 🧡 :
-* [Prisma](https://github.com/prisma/prisma)
-* [Nest](https://github.com/nestjs/nest)
-* [Expo](https://github.com/expo/expo)
-* [Chakra UI](https://github.com/chakra-ui/chakra-ui)
-* [Deno](https://github.com/denoland/deno)
-* [FastAPI](https://github.com/tiangolo/fastapi)
+First team member @ [Ramify](https://ramify.fr) (Nov. 2020)  
+Former Vice President @ [PoC Innovation](https://github.com/PoCInnovation)  
+Alumnus of EPITECH & Chung-Ang University (Seoul)  
+
+:computer: Home-server tinkerer & jailbreak enthusiast 🍎
 
 #### Contact
 
